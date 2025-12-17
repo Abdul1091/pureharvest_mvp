@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PureHarvest | Clean. Safe. Functional.</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.order-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            gtag('event', 'order_click', {
+            event_category: 'conversion',
+            event_label: btn.dataset.drink
+            });
+        });
+        });
+    });
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3DR7M8LR7M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-3DR7M8LR7M');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+<!-- ================= HEADER (FIXED) ================= -->
+<header class="fixed top-0 inset-x-0 z-50 bg-white border-b">
+  <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <div class="h-8 w-8 rounded-full bg-emerald-600"></div>
+      <span class="font-extrabold text-slate-900">PureHarvest</span>
+    </div>
+    <span class="text-xs font-semibold text-emerald-600">MVP</span>
+  </div>
+</header>
+
+<!-- Offset for fixed header -->
+<div class="h-16"></div>
+
+<!-- ================= HERO ================= -->
+<section class="max-w-6xl mx-auto px-6 py-24">
+
+  <div class="max-w-2xl">
+
+    <!-- Quiet signal instead of pill -->
+    <p class="text-xs uppercase tracking-widest text-slate-500 mb-6">
+      Pilot Project · Limited Release
+    </p>
+
+    <h1 class="text-5xl leading-tight font-extrabold text-slate-900 mb-8">
+      Functional drinks,<br>
+      made like a system —<br>
+      <span class="text-emerald-600">not a trend.</span>
+    </h1>
+
+    <p class="text-base text-slate-600 leading-relaxed mb-10">
+      PureHarvest produces juices and smoothies under controlled, repeatable processes.
+      Every blend is designed for a specific function: hydration, recovery, or sustained energy.
+      No improvisation. No unnecessary additives.
+    </p>
+
+    <p class="text-xs font-semibold text-slate-900 mb-10">
+        Prepared in small batches · Local sourcing · Feedback-driven iteration
+    </p>
+
+    <div class="flex items-center gap-6">
+      <a href="https://forms.gle/htvU12tLMP5xjGcm6"
+         target="_blank"
+         rel="noopener noreferrer"
+         data-drink="The Energizer"
+         class="order-btn inline-block bg-slate-900 text-white px-6 py-3 rounded-md font-semibold hover:bg-slate-800">
+        Request a bottle (via short form)
+      </a>
+
+      <a href="#menu"
+         class="inline-flex items-center gap-1 text-sm font-semibold text-slate-600 hover:text-slate-900 transition">
+        View sample blends
+        <span class="text-base">→</span>
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="max-w-7xl mx-auto px-6 mb-24">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+    <div class="bg-white p-6 rounded-xl border shadow-sm">
+      <h3 class="font-bold mb-2">Hygiene First</h3>
+      <p class="text-sm text-slate-600">
+        Controlled preparation environment and strict handling protocols.
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl border shadow-sm">
+      <h3 class="font-bold mb-2">Ingredient Transparency</h3>
+      <p class="text-sm text-slate-600">
+        No hidden sugars. No artificial boosters. What you see is what you get.
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl border shadow-sm">
+      <h3 class="font-bold mb-2">Repeatable Quality</h3>
+      <p class="text-sm text-slate-600">
+        Same formula, same taste, same outcome — every time.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= MENU ================= -->
+<main id="menu" class="max-w-7xl mx-auto px-6 mb-32">
+  <h2 class="text-3xl font-bold mb-10">Sample Menu</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Card -->
+    <div class="bg-white border rounded-xl overflow-hidden shadow-sm">
+      <div class="h-32 bg-orange-100 flex items-center justify-center text-4xl">🍊</div>
+      <div class="p-6">
+        <h3 class="font-bold text-lg mb-1">The Energizer</h3>
+        <p class="text-xs text-orange-700 mb-3">Pre-Workout</p>
+        <p class="text-sm text-slate-600 mb-4">
+          Carrot, Orange, Ginger, Turmeric
+        </p>
+        <a href="https://forms.gle/htvU12tLMP5xjGcm6"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-drink="The Energizer"
+           class="order-btn block text-center bg-slate-900 text-white py-2 rounded-lg font-semibold hover:bg-slate-800">
+          Place Order
+        </a>
+      </div>
+    </div>
+
+    <div class="bg-white border rounded-xl overflow-hidden shadow-sm">
+      <div class="h-32 bg-blue-50 flex items-center justify-center text-4xl">💧</div>
+      <div class="p-6">
+        <h3 class="font-bold text-lg mb-1">Hydra-Blast</h3>
+        <p class="text-xs text-blue-700 mb-3">Hydration</p>
+        <p class="text-sm text-slate-600 mb-4">
+          Watermelon, Coconut Water, Lime, Sea Salt
+        </p>
+        <a href="https://forms.gle/htvU12tLMP5xjGcm6"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-drink="The Energizer"
+           class="order-btn block text-center bg-slate-900 text-white py-2 rounded-lg font-semibold hover:bg-slate-800">
+          Place Order
+        </a>
+      </div>
+    </div>
+
+    <div class="bg-white border rounded-xl overflow-hidden shadow-sm">
+      <div class="h-32 bg-emerald-50 flex items-center justify-center text-4xl">🥬</div>
+      <div class="p-6">
+        <h3 class="font-bold text-lg mb-1">The Rebuilder</h3>
+        <p class="text-xs text-emerald-700 mb-3">Recovery</p>
+        <p class="text-sm text-slate-600 mb-4">
+          Spinach, Apple, Cucumber, Mint
+        </p>
+        <a href="https://forms.gle/htvU12tLMP5xjGcm6"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-drink="The Energizer"
+           class="order-btn block text-center bg-slate-900 text-white py-2 rounded-lg font-semibold hover:bg-slate-800">
+          Place Order
+        </a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- ================= CONTACT ================= -->
+<section class="max-w-7xl mx-auto px-6 text-center mb-32">
+  <p class="text-slate-600 mb-5">Questions, feedback, or bulk requests?</p>
+  <a href="https://whatsapp.com/dl/"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="inline-flex items-center bg-emerald-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-emerald-700">
+    Chat on WhatsApp
+  </a>
+</section>
+
+<!-- ================= FOOTER (FIXED) ================= -->
+<footer class="sticky bottom-0 bg-slate-900 text-slate-400 text-center py-3 text-xs">
+  PureHarvest MVP — Built for real-world validation.
+</footer>
+
+</body>
+
+</html>
